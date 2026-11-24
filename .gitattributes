@@ -1,2 +1,8 @@
 /mvnw text eol=lf
 *.cmd text eol=crlf
+
+# APM verifies deployed files against hashes in the lockfile.
+/.agents/skills/spring-development/** text eol=lf
+/.github/instructions/*.instructions.md text eol=lf
+/apm.yml text eol=lf
+/apm.lock.yaml text eol=lf
