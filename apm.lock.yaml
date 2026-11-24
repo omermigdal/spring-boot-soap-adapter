@@ -1,0 +1,102 @@
+lockfile_version: '1'
+apm_version: 0.35.0
+dependencies:
+- repo_url: omermigdal/apm
+  materialization_repo_url: Omermigdal/apm
+  name: omer-java-spring
+  host: github.com
+  resolved_commit: 003f5bd5270d6bf407de6335cbe8712e491ae7e3
+  resolved_ref: 003f5bd5270d6bf407de6335cbe8712e491ae7e3
+  version: 1.0.0
+  package_type: apm_package
+  deployed_files:
+  - .agents/skills/spring-development
+  - .agents/skills/spring-development/SKILL.md
+  - .agents/skills/spring-development/references/data-and-transactions.md
+  - .agents/skills/spring-development/references/reliability.md
+  - .agents/skills/spring-development/references/web-api.md
+  - .github/instructions/java.instructions.md
+  - .github/instructions/project-workflow.instructions.md
+  - .github/instructions/spring.instructions.md
+  deployed_file_hashes:
+    .agents/skills/spring-development/SKILL.md: sha256:462c3be4f9b073f29063603fa961ad95e7e082710313ae914c1111624e24f3f0
+    .agents/skills/spring-development/references/data-and-transactions.md: sha256:512218306d878949512aedd04b54261105ec07b34b8c1eef935c93cbd7069b35
+    .agents/skills/spring-development/references/reliability.md: sha256:90c005a5b0b677a6622fc5bc72629cc2ae0d9a9746e9daff202c794fe2cf7049
+    .agents/skills/spring-development/references/web-api.md: sha256:fdc9576694deac83db15cd1f546c0c39693eb39cf36953bc30feea5a2866b523
+    .github/instructions/java.instructions.md: sha256:a8524bb548deb344d04f363f02bf7f98cfcd022d1746342a124842fc5fe3727a
+    .github/instructions/project-workflow.instructions.md: sha256:0cb4194593b0aa63ff87c7451a7914f4811136b4d59bcb34dd2df7071d3353fc
+    .github/instructions/spring.instructions.md: sha256:9a3d35d41b649dd338bc720976d856f2b33d7ed29514ae0d74c6f13b11f2e435
+  content_hash: sha256:2de3006cbaa39332c66093117691a4e12f89bac499346cb069ae267523fee255
+deployments:
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/spring-development
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/spring-development/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: sha256:462c3be4f9b073f29063603fa961ad95e7e082710313ae914c1111624e24f3f0
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/spring-development/references/data-and-transactions.md
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: sha256:512218306d878949512aedd04b54261105ec07b34b8c1eef935c93cbd7069b35
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/spring-development/references/reliability.md
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: sha256:90c005a5b0b677a6622fc5bc72629cc2ae0d9a9746e9daff202c794fe2cf7049
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/spring-development/references/web-api.md
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: sha256:fdc9576694deac83db15cd1f546c0c39693eb39cf36953bc30feea5a2866b523
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/java.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: sha256:a8524bb548deb344d04f363f02bf7f98cfcd022d1746342a124842fc5fe3727a
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/project-workflow.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: sha256:0cb4194593b0aa63ff87c7451a7914f4811136b4d59bcb34dd2df7071d3353fc
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/spring.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: sha256:9a3d35d41b649dd338bc720976d856f2b33d7ed29514ae0d74c6f13b11f2e435

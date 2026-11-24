@@ -1,0 +1,7 @@
+name: spring-boot-soap-adapter
+version: 0.0.1
+targets:
+  - copilot
+dependencies:
+  apm:
+    - Omermigdal/apm#003f5bd5270d6bf407de6335cbe8712e491ae7e3
