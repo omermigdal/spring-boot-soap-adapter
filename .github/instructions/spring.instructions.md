@@ -1,18 +1,24 @@
 ---
-description: "Core Spring and Spring Boot conventions."
+description: "Spring Boot 4.x conventions for Spring components, contracts, and application configuration."
 applyTo: "**/*.java,**/application*.properties,**/application*.yml,**/application*.yaml"
 ---
 
-# Spring
+# Spring Boot 4.x
 
-Apply these rules only when working with Spring components, configuration, clients, web endpoints, persistence, or Spring tests.
+Apply these rules when the change concerns Spring behavior in the affected module. Confirm it from the task or nearby dependencies, imports, annotations, or configuration. A Java file in a Spring repository can contain plain Java logic.
 
-- Use constructor injection for required dependencies, with final fields and Lombok `@RequiredArgsConstructor`; write a constructor explicitly when custom constructor logic is required.
-- Use feature-oriented packaging and interfaces for major service or integration boundaries. Keep controllers thin, services stateless, and infrastructure concerns separated. Preserve existing contracts and avoid unrelated restructuring.
-- Validate input at boundaries. Use centralized exception handling where appropriate; map failures to suitable HTTP responses without exposing internals. Translate exceptions only when adding meaningful context, preserving the cause, and avoid duplicate logging.
-- Use Jackson 3 as the JSON library in Spring projects: import core and databind types from `tools.jackson` and annotations from `com.fasterxml.jackson.annotation`. Preserve existing serialization and unknown-field contracts. If migration or dependencies are needed, report that and obtain authorization rather than silently changing the project.
-- Use YAML for new application configuration; preserve an existing properties-based application unless YAML migration is requested. Bind related settings to validated `@ConfigurationProperties`, following the existing namespace and naming conventions.
-- Protect secrets and sensitive data; apply parameterized queries, authorization, CSRF, CORS, and output encoding appropriate to the application's threat model and clients.
-- For each service change, ensure structured logs and correlation, Micrometer metrics, OpenTelemetry tracing, and health, readiness, and liveness probes are present. Reuse existing infrastructure; if a required capability is absent, report the gap and seek authorization before adding infrastructure or dependencies.
-- For every Spring task or review, include a concise Green/Yellow/Red assessment of API contract, validation/errors, service separation, data access, security, observability, test coverage, and configuration. Mark unexamined areas as not assessed.
-- Use the `spring-development` skill when available for task-specific guidance. Core rules remain here because skill activation can vary by client.
+## Compatibility and boundaries
+
+- Verify the affected module's resolved Boot and library versions before selecting APIs, starters, or properties. Keep managed dependencies aligned with its Boot parent or BOM. Use Jakarta APIs for migrated specifications and keep Java SE packages such as `javax.sql`.
+- Use constructor injection with private final fields for required dependencies. Use Lombok `@RequiredArgsConstructor` if the project already uses Lombok and no custom initialization is needed.
+- Follow the module's feature and layer boundaries. Keep transport handling in controllers, business logic in services or established use cases, and integration code in infrastructure. Introduce an interface or additional layer where a real boundary or project convention calls for it.
+- Validate external input and map failures centrally to stable transport responses. Preserve public contracts, exception causes, and sensitive-data handling.
+- Use Boot's configured mapper and Jackson 3 for new Jackson integrations on Boot 4.x. Jackson 3 core and databind use `tools.jackson` and Jackson annotations still use `com.fasterxml.jackson.annotation`. Preserve wire behavior, including nulls, enum values, and unknown fields. Treat Jackson 2 migration as a separate change.
+
+## Configuration and runtime behavior
+
+- Extend the module's existing configuration format, import mechanism, and property names. Use YAML for new applications when the project has no format convention. Bind related settings with `@ConfigurationProperties` and use `@Validated` and nested `@Valid` where validation is needed.
+- Keep secrets in an approved external source. Set `spring.profiles.active` and `spring.profiles.include` in non-profile-specific configuration or through supported external overrides. Use `spring.config.activate.on-profile` to activate a document conditionally.
+- For proxy-based advice such as method security or caching, verify that the caller invokes the Spring-managed proxy. A call between methods on the same instance bypasses that advice.
+- Reuse the project's security, logging, metrics, tracing, and health infrastructure where the change affects those concerns. Keep metric tags low-cardinality and free of sensitive or request-specific data. Report required gaps before adding infrastructure or dependencies.
+- Use the `spring-development` skill for relevant Spring workflows when available. In reviews, report evidence and material risks in affected areas. Use a Green/Yellow/Red assessment when requested, with unexamined areas marked as such.

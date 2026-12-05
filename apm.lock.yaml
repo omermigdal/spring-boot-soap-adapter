@@ -5,8 +5,8 @@ dependencies:
   materialization_repo_url: Omermigdal/apm
   name: omer-java-spring
   host: github.com
-  resolved_commit: 003f5bd5270d6bf407de6335cbe8712e491ae7e3
-  resolved_ref: 003f5bd5270d6bf407de6335cbe8712e491ae7e3
+  resolved_commit: cbb365afc16027dfc7c425e1c65819b1caecfe90
+  resolved_ref: cbb365afc16027dfc7c425e1c65819b1caecfe90
   version: 1.0.0
   package_type: apm_package
   deployed_files:
@@ -18,15 +18,17 @@ dependencies:
   - .github/instructions/java.instructions.md
   - .github/instructions/project-workflow.instructions.md
   - .github/instructions/spring.instructions.md
+  - .github/instructions/testing.instructions.md
   deployed_file_hashes:
-    .agents/skills/spring-development/SKILL.md: sha256:462c3be4f9b073f29063603fa961ad95e7e082710313ae914c1111624e24f3f0
-    .agents/skills/spring-development/references/data-and-transactions.md: sha256:512218306d878949512aedd04b54261105ec07b34b8c1eef935c93cbd7069b35
-    .agents/skills/spring-development/references/reliability.md: sha256:90c005a5b0b677a6622fc5bc72629cc2ae0d9a9746e9daff202c794fe2cf7049
-    .agents/skills/spring-development/references/web-api.md: sha256:fdc9576694deac83db15cd1f546c0c39693eb39cf36953bc30feea5a2866b523
-    .github/instructions/java.instructions.md: sha256:a8524bb548deb344d04f363f02bf7f98cfcd022d1746342a124842fc5fe3727a
-    .github/instructions/project-workflow.instructions.md: sha256:0cb4194593b0aa63ff87c7451a7914f4811136b4d59bcb34dd2df7071d3353fc
-    .github/instructions/spring.instructions.md: sha256:9a3d35d41b649dd338bc720976d856f2b33d7ed29514ae0d74c6f13b11f2e435
-  content_hash: sha256:2de3006cbaa39332c66093117691a4e12f89bac499346cb069ae267523fee255
+    .agents/skills/spring-development/SKILL.md: sha256:67067e44060a8302033206a79c446fa50df8e5d7370c6a358a09461afa20758b
+    .agents/skills/spring-development/references/data-and-transactions.md: sha256:615d4f0dea84a0c5a855e859e92c39e6cf7cdbed839e9047dc40ac76d478c492
+    .agents/skills/spring-development/references/reliability.md: sha256:edf2343fcd9ec13d15c6f0389fc6e6bff981d6e45d89fab70783589bceea0f5a
+    .agents/skills/spring-development/references/web-api.md: sha256:e1f53b42885db8dffc3bdfd45a4c7441ef44a11b378d28754eccc75f54552eee
+    .github/instructions/java.instructions.md: sha256:a27d03a7b5020eaa5ae4f309f1303c18ff1b1f6b80ae39852524a66f21dff652
+    .github/instructions/project-workflow.instructions.md: sha256:368ace1f6b5123677572cd3b494d6d8df782ce08bc7fedd39c7bf714e39fabb1
+    .github/instructions/spring.instructions.md: sha256:e76b51646d6f44fa55193fa863bd4abfcbb2a5586b59dcb170384a236c5a65d0
+    .github/instructions/testing.instructions.md: sha256:4eeb23e97157d24581b514570b613b09e7d8153aad661a6ec3e1c20a79650714
+  content_hash: sha256:4a554e6b915fbcb7bbc55d1c7d7cd4fade096d7e14662ac7efbf46e9de1951e5
 deployments:
 - kind: project-relative
   target: copilot
@@ -45,7 +47,7 @@ deployments:
   owners:
   - omermigdal/apm
   active_owner: omermigdal/apm
-  content_hash: sha256:462c3be4f9b073f29063603fa961ad95e7e082710313ae914c1111624e24f3f0
+  content_hash: sha256:67067e44060a8302033206a79c446fa50df8e5d7370c6a358a09461afa20758b
 - kind: project-relative
   target: copilot
   value: .agents/skills/spring-development/references/data-and-transactions.md
@@ -54,7 +56,7 @@ deployments:
   owners:
   - omermigdal/apm
   active_owner: omermigdal/apm
-  content_hash: sha256:512218306d878949512aedd04b54261105ec07b34b8c1eef935c93cbd7069b35
+  content_hash: sha256:615d4f0dea84a0c5a855e859e92c39e6cf7cdbed839e9047dc40ac76d478c492
 - kind: project-relative
   target: copilot
   value: .agents/skills/spring-development/references/reliability.md
@@ -63,7 +65,7 @@ deployments:
   owners:
   - omermigdal/apm
   active_owner: omermigdal/apm
-  content_hash: sha256:90c005a5b0b677a6622fc5bc72629cc2ae0d9a9746e9daff202c794fe2cf7049
+  content_hash: sha256:edf2343fcd9ec13d15c6f0389fc6e6bff981d6e45d89fab70783589bceea0f5a
 - kind: project-relative
   target: copilot
   value: .agents/skills/spring-development/references/web-api.md
@@ -72,7 +74,7 @@ deployments:
   owners:
   - omermigdal/apm
   active_owner: omermigdal/apm
-  content_hash: sha256:fdc9576694deac83db15cd1f546c0c39693eb39cf36953bc30feea5a2866b523
+  content_hash: sha256:e1f53b42885db8dffc3bdfd45a4c7441ef44a11b378d28754eccc75f54552eee
 - kind: project-relative
   target: copilot
   value: .github/instructions/java.instructions.md
@@ -81,7 +83,7 @@ deployments:
   owners:
   - omermigdal/apm
   active_owner: omermigdal/apm
-  content_hash: sha256:a8524bb548deb344d04f363f02bf7f98cfcd022d1746342a124842fc5fe3727a
+  content_hash: sha256:a27d03a7b5020eaa5ae4f309f1303c18ff1b1f6b80ae39852524a66f21dff652
 - kind: project-relative
   target: copilot
   value: .github/instructions/project-workflow.instructions.md
@@ -90,7 +92,7 @@ deployments:
   owners:
   - omermigdal/apm
   active_owner: omermigdal/apm
-  content_hash: sha256:0cb4194593b0aa63ff87c7451a7914f4811136b4d59bcb34dd2df7071d3353fc
+  content_hash: sha256:368ace1f6b5123677572cd3b494d6d8df782ce08bc7fedd39c7bf714e39fabb1
 - kind: project-relative
   target: copilot
   value: .github/instructions/spring.instructions.md
@@ -99,4 +101,13 @@ deployments:
   owners:
   - omermigdal/apm
   active_owner: omermigdal/apm
-  content_hash: sha256:9a3d35d41b649dd338bc720976d856f2b33d7ed29514ae0d74c6f13b11f2e435
+  content_hash: sha256:e76b51646d6f44fa55193fa863bd4abfcbb2a5586b59dcb170384a236c5a65d0
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/testing.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - omermigdal/apm
+  active_owner: omermigdal/apm
+  content_hash: sha256:4eeb23e97157d24581b514570b613b09e7d8153aad661a6ec3e1c20a79650714
